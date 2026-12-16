@@ -43,8 +43,8 @@ jobs:
             rustflags: -C target-cpu=x86-64-v3
           - os: windows-11-arm
             arch: ARM64
-          - os: macos-latest
-            arch: ARM64
+          - os: macos-15-intel
+            arch: X64
     env:
       RUSTFLAGS: -Dwarnings ${{ matrix.rustflags }}
     steps:
